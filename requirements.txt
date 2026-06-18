@@ -1,0 +1,4 @@
+pyTelegramBotAPI
+fastapi-poe==0.0.48
+sse-starlette
+uvicorn
